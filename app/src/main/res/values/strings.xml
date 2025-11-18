@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Công việc</string>
+    <string name="action_settings">Cài đặt</string>
+
+    <!-- App specific strings -->
+    <string name="add_task_menu">Thêm công việc</string>
+    <string name="add_task_title">Thêm công việc mới</string>
+    <string name="add_task_message">Bạn muốn làm gì tiếp theo?</string>
+    <string name="update_task_title">Cập nhật công việc</string>
+    <string name="add_button">Thêm</string>
+    <string name="update_button">Cập nhật</string>
+    <string name="cancel_button">Hủy</string>
+    <string name="task_placeholder">Công việc</string>
+
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="lorem_ipsum">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</string>
+</resources>
